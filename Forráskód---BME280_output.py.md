@@ -1,3 +1,6 @@
+/home/pi/weather-station/BME280_output.py
+Ezen fájl szolgáltatja a hőmérséklet, nyomás és páratartalom adatokat további feldolgozásra.
+
 ```python
 import bme280           # A BME280 python könyvtára - letöltése: sudo pip3 install RPi.bme280
 import smbus2
@@ -13,3 +16,5 @@ def read_all():
     bme280_data = bme280.sample(bus,address)
     return bme280_data.humidity, bme280_data.pressure, bme280_data.temperature
 ```
+
+A ```python def read_all() ```
