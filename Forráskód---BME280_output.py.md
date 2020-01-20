@@ -23,3 +23,4 @@ def read_all():
     bme280_data = bme280.sample(bus,address)
     return bme280_data.humidity, bme280_data.pressure, bme280_data.temperature
 ```
+Alapértelmezett működésben a szenzor 1Hz-n (azaz másodpercenként) vesz mintákat.
