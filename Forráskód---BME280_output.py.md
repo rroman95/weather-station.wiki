@@ -2,7 +2,7 @@
 Ezen fájl szolgáltatja a hőmérséklet, nyomás és páratartalom adatokat további feldolgozásra.
 
 ```python
-import bme280           # A BME280 python könyvtára - letöltése: sudo pip3 install RPi.bme280
+import bme280       # A BME280 python könyvtára - letöltése: sudo pip3 install RPi.bme280
 import smbus2
 from time import sleep  # teszteléshez használt késleltetés - jelen kódban nem használjuk
 
