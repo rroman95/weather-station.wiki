@@ -1,4 +1,4 @@
-/home/pi/weather-station/BME280_output.py
+/home/pi/weather-station/BME280_output.py  
 Ezen fájl szolgáltatja a hőmérséklet, nyomás és páratartalom adatokat további feldolgozásra.
 
 ```python
@@ -17,7 +17,9 @@ def read_all():
     return bme280_data.humidity, bme280_data.pressure, bme280_data.temperature
 ```
 
-A 
+A kód kimenetként három változót küld, melyeket a read_all() funkcióval tudunk meghívni.
 ```python 
-def read_all()
+def read_all():      
+    bme280_data = bme280.sample(bus,address)
+    return bme280_data.humidity, bme280_data.pressure, bme280_data.temperature
 ```
