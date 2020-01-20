@@ -1,0 +1,11 @@
+Használt könyvtárak:
+```python
+import csv        # Az adatokat csv (comma separated values) fájlokban mentjük
+import time       # a sleep() funkció található itt, mellyel a mintavételezés gyakoriságát állítjuk
+import os.path    # az os.path.join egy egyszerű módja több változóból álló fájlnevek/utak összefűzéséhéz
+import bme280_output
+import ds18b20_therm
+from datetime import datetime # A dátum és jelenlegi idő eléréséhez szükséges könyvtárak
+from datetime import date
+import datetime
+```
