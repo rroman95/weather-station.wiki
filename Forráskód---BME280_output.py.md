@@ -17,4 +17,7 @@ def read_all():
     return bme280_data.humidity, bme280_data.pressure, bme280_data.temperature
 ```
 
-A ```python def read_all() ```
+A 
+```python 
+def read_all()
+```
