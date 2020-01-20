@@ -9,4 +9,5 @@ from datetime import datetime # A dátum és jelenlegi idő eléréséhez szüks
 from datetime import date
 import datetime
 ```
-A kód két fő része a két egybeágyazott ciklusból áll, van egy végtelenített while True: ciklusunk  és egy while (now < endtime): ciklusunk.
+
+A kód két fő része a két egybeágyazott ciklusból áll, van egy végtelenített while True: ciklusunk  és egy while (now < endtime): ciklusunk.  A 16-35 sorokban inicializáljuk a használt változóinkat. Fontos, hogy éjfél utáni dátumváltáskor az új csv fájlban íráskor ezek a változók kinullázódjanak illetve a szenzoradatokat tároló változókat már a folyamatos frissítés elött itt frissítjük, hogy ne 0 (valótlan) értékröl induljanak.
