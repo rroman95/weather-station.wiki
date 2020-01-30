@@ -20,6 +20,4 @@ Ezen kódrészlet egy új .csv fájlt nyit, a fájlokat az adott dátum szerint 
         csv_writer.writeheader()
 ```
 
-Föciklus kezdete
- ```python
- while (now < endtime):  ```
+Föciklus kezdet  ``` while (now < endtime): ``` 
