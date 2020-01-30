@@ -59,3 +59,4 @@ az adott adat természete szerint. A továbbiakban ez a táblázat fog segíteni
 A ```  print(current_time,round(ambient_temperature,2),round(ground_temp,2), round(humidity,2),round (Bar,2)) ``` sor
 a debugolás során használatos. Ez nem ment sehova adatot, pusztán kiírja az értékeket, tesztelése használatos.  
   
+Magát a mintavételezés gyakoriságát a ```time.sleep(3600)``` parancs végzi. 3600 másodperc az alapbeállítás, azaz egy óra.
