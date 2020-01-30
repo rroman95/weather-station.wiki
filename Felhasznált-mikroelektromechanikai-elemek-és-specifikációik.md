@@ -1,5 +1,5 @@
-Felhasznált mikroelektromechanikai elemek és specifikációik:
-BME280 
+Felhasznált mikroelektromechanikai elemek és specifikációik:  
+BME280  
 A BME280 a BOSCH által gyártott elterjedt, költséghatékony,  és relatíve pontos kombinált szenzor, mely képes a hőmérséklet, a nyomás és a páratartalom érzékelésére.
 Forrás: https://datasheet4u.com/datasheet-parts/BME280-datasheet.php?id=1096951
 
