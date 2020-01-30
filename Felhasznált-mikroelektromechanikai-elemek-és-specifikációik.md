@@ -2,7 +2,7 @@ Felhasznált mikroelektromechanikai elemek és specifikációik:
 BME280  
 A BME280 a BOSCH által gyártott elterjedt, költséghatékony,  és relatíve pontos kombinált szenzor, mely képes a hőmérséklet, a nyomás és a páratartalom érzékelésére.  
 Forrás: https://datasheet4u.com/datasheet-parts/BME280-datasheet.php?id=1096951  
-![](https://ibb.co/HzG9T6p)  
+![](https://github.com/rroman95/weather-station/blob/master/senzor%20spec.png)  
 ![](https://github.com/rroman95/weather-station/blob/master/BME280.png) 
 
 DS18B20  
@@ -13,5 +13,5 @@ Működési feszültség:  3.0V – 5.0V
 Mintavételezés: 750ms  
 Forrás:https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf  
 Tűrési határ:
-![](https://ibb.co/stbVcs2)
+![](https://github.com/rroman95/weather-station/blob/master/DS18B20_errorcurve.png)
 
