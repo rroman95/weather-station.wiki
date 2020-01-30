@@ -19,3 +19,5 @@ Ezen kódrészlet egy új .csv fájlt nyit, a fájlokat az adott dátum szerint 
         csv_writer = csv.DictWriter(csv_file, fieldnames=fieldnames)
         csv_writer.writeheader()
 ```
+
+Föciklus kezdete ```python while (now < endtime):  ```
