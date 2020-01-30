@@ -20,7 +20,8 @@ Ezen kódrészlet egy új .csv fájlt nyit, a fájlokat az adott dátum szerint 
         csv_writer.writeheader()
 ```
 
-Föciklus kezdet  ``` while (now < endtime): ```  
+Föciklus kezdet  ``` while (now < endtime): ```
+  
 A gyüjtött információk klasszikus módon való átlagolása. A NumberOfIterations egy ciklusszámláló, ez adja vissza, hogy mennyiszer vettünk adatokat.
 ```python
  if (ambient_temperature > max_temp):
@@ -36,3 +37,20 @@ A gyüjtött információk klasszikus módon való átlagolása. A NumberOfItera
             avg_humidity = all_humidity / NumberOfIterations
             avg_bar = all_bar / NumberOfIterations
 ```
+A gyüjtött adatokat egy .csv táblázatban mentsük (comma separated values), melynek minden adott oszlopát külön nevezzük el
+az adott adat természete szerint. A továbbiakban ez a táblázat fog segíteni a vizualizálásban.
+```python
+   info = {
+                "Time": current_time,
+                "Temp": round(ambient_temperature,2),
+                "Grnd.Temp": round(ground_temp,2),
+                "Humidity": round(humidity,2),
+                "Pressure": round(Bar,2),
+                "Avg.Temp": round(avg_temperature,2),
+                "Avg.Humidity": round(avg_humidity,2),
+                "Avg.Pressure": round(avg_bar, 2),
+                "Min.Temp": round(min_temp, 2),
+                "Max.Temp": round (max_temp, 2)                
+            }
+```
+  
