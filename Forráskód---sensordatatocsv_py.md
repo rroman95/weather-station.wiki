@@ -52,5 +52,10 @@ az adott adat természete szerint. A továbbiakban ez a táblázat fog segíteni
                 "Min.Temp": round(min_temp, 2),
                 "Max.Temp": round (max_temp, 2)                
             }
+
+            csv_writer.writerow(info)
 ```
+
+A ```  print(current_time,round(ambient_temperature,2),round(ground_temp,2), round(humidity,2),round (Bar,2)) ``` sor
+a debugolás során használatos. Ez nem ment sehova adatot, pusztán kiírja az értékeket, tesztelése használatos.  
   
