@@ -22,3 +22,24 @@ now = datetime.datetime.now()
     if (now>endtime):
 ```
 A filename mindig az adott dátumnak felel meg.  
+
+Az alábbi kód segítségével állítjuk be a plotterre felvitt adatok kórdiátáit, melyeket a csv fájlból olvasunk be.    
+```python
+ x = data['Time']
+    y1 = data['Temp']
+    y2 = data['Humidity']
+    y3 = data['Pressure']
+    y4 = data['Grnd.Temp']
+    min_temp = data['Min.Temp']
+    max_temp = data['Max.Temp']
+    avg_temperature = data['Avg.Temp']
+```
+A plottolási folyamat több adatra  
+```python
+plt.plot(x,y1, label = 'Temperature',color = 'red')
+    plt.plot(x,y2, label = 'Humidity', color = 'cyan')
+    plt.plot(x,y3, label = 'Bar', color = 'green')
+    plt.plot(x,y4, 'g--',label = 'Grnd.Temp', color = 'crimson')
+```
+A plotter gráfban azért, hogy az x tengely mentén megjelenített idök ne fedjék egymást, elfordítjuk azokat 90 fokos szögben ``` plt.xticks(rotation=90)``` . 
+Minden egyes vizualizálás után mentjük a jelenlegi gráfot a  ```plt.savefig('/home/pi/weather-station/data/'+filename+'.png') ``` paranccsal az adott könyvtárba. 
