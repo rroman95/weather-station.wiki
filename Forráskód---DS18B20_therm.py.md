@@ -1,1 +1,0 @@
-/home/pi/weather-station/DS18B20_therm.py
