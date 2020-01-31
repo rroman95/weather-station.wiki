@@ -1,7 +1,7 @@
 # Raspberry PI – Idöjárás Állomás
 Az idöjárás állomás egy Raspberry Pi B+ modell segítségével valósult meg.  
 **Specifikációk:**
-* Broadcom BCM2837B0, Cortex-A53 (ARMv8) 64-bit SoC @ 1.4GHz
+* Broadcom BCM2837B0, Cortex-A53 (ARMv8) 64-bit SoC @ 1.4GHz  
 *1GB LPDDR2 SDRAM
 *2.4GHz and 5GHz IEEE 802.11.b/g/n/ac wireless LAN, Bluetooth 4.2, BLE
 *Gigabit Ethernet over USB 2.0 (maximum throughput 300 Mbps)
