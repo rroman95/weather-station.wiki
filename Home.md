@@ -1,4 +1,4 @@
-# Raspberry PI – Idöjárás Állomás
+# Raspberry PI – Idöjárás Állomás  
 Az idöjárás állomás egy Raspberry Pi B+ modell segítségével valósult meg.  
 **Specifikációk:**  
 * Broadcom BCM2837B0, Cortex-A53 (ARMv8) 64-bit SoC @ 1.4GHz  
@@ -23,5 +23,5 @@ A projekt keretein belül a **Raspbian Buster with Desktop 4.19** (megjelent: 20
 
 A projekt célja egy önállóan működő, az adatokat vizualizálni képes és ezekről értesítéseket küldő állomás megépítése volt a cél.  
 Az adatok küldése az Android készülékre a PushBullet applikáció ingyenes verziójának segítségével történik. PushBullet: https://www.pushbullet.com/  
-**Egy nap mérési adatai - Perbete, 2020.1.29 Szerda - (Szlovákia, Nyitrai kerület)**  
+**Egy nap mérési adatai - Perbete, 2020.1.29. Szerda - (Szlovákia, Nyitrai kerület)**  
 ![](https://github.com/rroman95/weather-station/blob/master/Figure_1.png)  
