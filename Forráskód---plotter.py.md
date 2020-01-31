@@ -14,3 +14,11 @@ from datetime import date
 import datetime
 import time #idö adatok lekérdezése
 ```
+Dátum változásakor a kód új fájlból olvassa be az adatokat. Ezt a dátumváltozást  a jelenlegi idö és a végidö összehasonlításával figyeljük.  
+```python
+now = datetime.datetime.now()
+    endtime = now.replace(hour=23, minute=59,second = 0, microsecond= 0)
+    filename = str(date.today())
+    if (now>endtime):
+```
+A filename mindig az adott dátumnak felel meg.  
